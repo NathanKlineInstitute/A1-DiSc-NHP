@@ -50,4 +50,4 @@ See [citation](CITATION.md) and the [MIT license](LICENSE) with its [scope and t
 
 ## Contributors
 
-Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [provenance](PROVENANCE.md) and [citation](CITATION.md).
+Yoshinao Kajikawa (NKI) collected the nonhuman primate electrophysiological data. Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [provenance](PROVENANCE.md) and [citation](CITATION.md).

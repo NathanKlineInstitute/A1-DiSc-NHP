@@ -2,7 +2,7 @@
 
 *Biophysical modeling reveals how recording geometry shapes representations of cortical activity.* Journal of Neural Engineering, manuscript JNE-111666, provisionally accepted for publication.
 
-Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [provenance](PROVENANCE.md).
+Yoshinao Kajikawa (NKI) collected the nonhuman primate electrophysiological data. Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [provenance](PROVENANCE.md).
 
 The computational model is maintained in the [model repository](https://github.com/NathanKlineInstitute/A1-DiSc-JNE). Its earlier publication is:
 

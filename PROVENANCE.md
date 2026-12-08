@@ -8,4 +8,4 @@ The analysis computes all-contact spatial correlations and selected-contact resp
 
 ## Contributors
 
-Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [citation](CITATION.md).
+Yoshinao Kajikawa (NKI) collected the nonhuman primate electrophysiological data. Alan Diaz-Montiel (NKI) developed the experimental data analysis and visualizations in collaboration with Amada Abrego and Jace Willis at UTH. See [citation](CITATION.md).
