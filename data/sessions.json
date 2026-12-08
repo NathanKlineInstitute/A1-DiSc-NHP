@@ -1,0 +1,742 @@
+[
+  {
+    "session": "cr19_251103_134626",
+    "short_id": "D1",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1909,
+    "source_archive": "cr19_251103_134626_processed_lfp-none.npz",
+    "source_bytes": 522167338,
+    "source_mtime_ns": 1779970647534806893,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 610918783,
+        "uncompressed_bytes": 15400
+      },
+      "trigger_times.npy": {
+        "crc32": 2207509520,
+        "uncompressed_bytes": 15400
+      },
+      "lfp_windows.npy": {
+        "crc32": 756892108,
+        "uncompressed_bytes": 293222528
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 560335525,
+        "uncompressed_bytes": 293222528
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 3665136596,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "e838667ba53f57b9aa63d975b7edad686905a297205097610ec50884713cfef7",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr19_251103_134626_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "cr23_251112_122643",
+    "short_id": "D2",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1515,
+    "source_archive": "cr23_251112_122643_processed_lfp-none.npz",
+    "source_bytes": 412945634,
+    "source_mtime_ns": 1779907663920059363,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 662835120,
+        "uncompressed_bytes": 12248
+      },
+      "trigger_times.npy": {
+        "crc32": 394370682,
+        "uncompressed_bytes": 12248
+      },
+      "lfp_windows.npy": {
+        "crc32": 1586298579,
+        "uncompressed_bytes": 232704128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 3497112282,
+        "uncompressed_bytes": 232704128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 2559174185,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "80a8e5267bc92b97a38c275170d6ca57b3e6d5fdc8f093ec9834c7f9b15e4402",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr23_251112_122643_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "cr25_251117_114700",
+    "short_id": "D3",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1470,
+    "source_archive": "cr25_251117_114700_processed_lfp-none.npz",
+    "source_bytes": 398646040,
+    "source_mtime_ns": 1779907673768059011,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3490611575,
+        "uncompressed_bytes": 11888
+      },
+      "trigger_times.npy": {
+        "crc32": 2318603558,
+        "uncompressed_bytes": 11888
+      },
+      "lfp_windows.npy": {
+        "crc32": 3306365905,
+        "uncompressed_bytes": 225792128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 1579104207,
+        "uncompressed_bytes": 225792128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 3206128689,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "ffc29634d03c75b88ebe3eb4e05f337fb0022912b0ad15adffc7f46a11489a50",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr25_251117_114700_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "cr34_251203_113736",
+    "short_id": "D4",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1501,
+    "source_archive": "cr34_251203_113736_processed_lfp-none.npz",
+    "source_bytes": 405068106,
+    "source_mtime_ns": 1779907717188057458,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3662935269,
+        "uncompressed_bytes": 12136
+      },
+      "trigger_times.npy": {
+        "crc32": 1554739553,
+        "uncompressed_bytes": 12136
+      },
+      "lfp_windows.npy": {
+        "crc32": 2878699774,
+        "uncompressed_bytes": 230553728
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 947978733,
+        "uncompressed_bytes": 230553728
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 2754912028,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "6e50d566bb6788b47ab65d5abfd437abf599a7a9e2c9f98d8268021df951179e",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr34_251203_113736_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "sd29_230921_145256",
+    "short_id": "D5",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1516,
+    "source_archive": "sd29_230921_145256_processed_lfp-none.npz",
+    "source_bytes": 415486824,
+    "source_mtime_ns": 1779907736100056782,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3273996136,
+        "uncompressed_bytes": 12256
+      },
+      "trigger_times.npy": {
+        "crc32": 2386124638,
+        "uncompressed_bytes": 12256
+      },
+      "lfp_windows.npy": {
+        "crc32": 847552091,
+        "uncompressed_bytes": 232857728
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 1591278258,
+        "uncompressed_bytes": 232857728
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 2963045979,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "4a867b839c87019cda009d7c23c46970f00f2ef2aa1f9fc61220cb0fe0bbb009",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/sd29_230921_145256_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "sd33_240110_115023",
+    "short_id": "D6",
+    "probe": "DiSc",
+    "contacts": 64,
+    "trials": 1201,
+    "source_archive": "sd33_240110_115023_processed_lfp-none.npz",
+    "source_bytes": 325660228,
+    "source_mtime_ns": 1779907686967058539,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 2250917301,
+        "uncompressed_bytes": 9736
+      },
+      "trigger_times.npy": {
+        "crc32": 1696272221,
+        "uncompressed_bytes": 9736
+      },
+      "lfp_windows.npy": {
+        "crc32": 1066596042,
+        "uncompressed_bytes": 184473728
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "mua_windows.npy": {
+        "crc32": 2078037088,
+        "uncompressed_bytes": 184473728
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 2917550258,
+        "uncompressed_bytes": 4928
+      },
+      "metadata.npy": {
+        "crc32": 4027103908,
+        "uncompressed_bytes": 708
+      }
+    },
+    "features_sha256": "30a6c03f532447b7e15867d4470bf7e14aa15877704415212fad8183898c0675",
+    "sample_rate_hz": 2000,
+    "units": "uncalibrated source amplitude",
+    "mean_estimator": "mean of trial energies",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/sd33_240110_115023_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "raw recording-clock trigger seconds; epoch grid rounded relative to processed time origin"
+  },
+  {
+    "session": "cr08008",
+    "short_id": "U1",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1050,
+    "source_archive": "cr08008_uprobe_processed_lfp-none.npz",
+    "source_bytes": 87741447,
+    "source_mtime_ns": 1782485689924861965,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3100171281,
+        "uncompressed_bytes": 8528
+      },
+      "trigger_times.npy": {
+        "crc32": 2934555803,
+        "uncompressed_bytes": 8528
+      },
+      "lfp_windows.npy": {
+        "crc32": 2873519385,
+        "uncompressed_bytes": 173880128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 876151169,
+        "uncompressed_bytes": 173880128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 2092739377,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "097990e5b59600d397f4cdd0c5f192927c4cbbe0f58888f1390536a85674eb06",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr08008_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "cr11005",
+    "short_id": "U2",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1170,
+    "source_archive": "cr11005_uprobe_processed_lfp-none.npz",
+    "source_bytes": 94672030,
+    "source_mtime_ns": 1782484186727915724,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3095283524,
+        "uncompressed_bytes": 9488
+      },
+      "trigger_times.npy": {
+        "crc32": 3862131652,
+        "uncompressed_bytes": 9488
+      },
+      "lfp_windows.npy": {
+        "crc32": 859117808,
+        "uncompressed_bytes": 193752128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 4185822108,
+        "uncompressed_bytes": 193752128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 1869916737,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "5e7612f8f221f5fed5feaa39847f34af9e7c4a76fb9a87ddd61ff29c2615a588",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr11005_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "cr15008",
+    "short_id": "U3",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1080,
+    "source_archive": "cr15008_uprobe_processed_lfp-none.npz",
+    "source_bytes": 86042964,
+    "source_mtime_ns": 1782485945966852808,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 1884204183,
+        "uncompressed_bytes": 8768
+      },
+      "trigger_times.npy": {
+        "crc32": 600476070,
+        "uncompressed_bytes": 8768
+      },
+      "lfp_windows.npy": {
+        "crc32": 3981853237,
+        "uncompressed_bytes": 178848128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 3413880995,
+        "uncompressed_bytes": 178848128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 891928360,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "85d23b5fca68848f31c88b54e5ac6310b0f56151319250c58596b0745aa86f7d",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr15008_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "cr33010",
+    "short_id": "U4",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1020,
+    "source_archive": "cr33010_uprobe_processed_lfp-none.npz",
+    "source_bytes": 79911500,
+    "source_mtime_ns": 1782486522432832192,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 4088492621,
+        "uncompressed_bytes": 8288
+      },
+      "trigger_times.npy": {
+        "crc32": 3632563798,
+        "uncompressed_bytes": 8288
+      },
+      "lfp_windows.npy": {
+        "crc32": 1757314238,
+        "uncompressed_bytes": 168912128
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 2856000258,
+        "uncompressed_bytes": 168912128
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 2672017875,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "894869e33ec68d28f8a43534848ca2a565b552b101dda765a16ddda1a65254b5",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/cr33010_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "sd21012",
+    "short_id": "U5",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1051,
+    "source_archive": "sd21012_uprobe_processed_lfp-none.npz",
+    "source_bytes": 83710938,
+    "source_mtime_ns": 1782486688152826266,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 3841496177,
+        "uncompressed_bytes": 8536
+      },
+      "trigger_times.npy": {
+        "crc32": 3409835155,
+        "uncompressed_bytes": 8536
+      },
+      "lfp_windows.npy": {
+        "crc32": 2583656833,
+        "uncompressed_bytes": 174045728
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 1206799060,
+        "uncompressed_bytes": 174045728
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 3666998290,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "bd92a0bb389a12787b765966e92fac1ea45f45189c4b9fad4b5eaa0f5f7e3e0a",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/sd21012_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "sd24010",
+    "short_id": "U6",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1158,
+    "source_archive": "sd24010_uprobe_processed_lfp-none.npz",
+    "source_bytes": 95021795,
+    "source_mtime_ns": 1782486823358821431,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 1233880581,
+        "uncompressed_bytes": 9392
+      },
+      "trigger_times.npy": {
+        "crc32": 1920619675,
+        "uncompressed_bytes": 9392
+      },
+      "lfp_windows.npy": {
+        "crc32": 1355231966,
+        "uncompressed_bytes": 191764928
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 3420480748,
+        "uncompressed_bytes": 191764928
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 1660883108,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "fb732dbe9032382b05cc71f3e388c7c2992501ede9b689161a6e8005c713704e",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/sd24010_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "sd26006",
+    "short_id": "U7",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 901,
+    "source_archive": "sd26006_uprobe_processed_lfp-none.npz",
+    "source_bytes": 73686306,
+    "source_mtime_ns": 1782486922594817882,
+    "source_numeric_member_identity": {
+      "events.npy": {
+        "crc32": 4008344211,
+        "uncompressed_bytes": 7336
+      },
+      "trigger_times.npy": {
+        "crc32": 1889190498,
+        "uncompressed_bytes": 7336
+      },
+      "lfp_windows.npy": {
+        "crc32": 1285301963,
+        "uncompressed_bytes": 149205728
+      },
+      "lfp_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "mua_windows.npy": {
+        "crc32": 3127550626,
+        "uncompressed_bytes": 149205728
+      },
+      "mua_window_time_ms.npy": {
+        "crc32": 3820348599,
+        "uncompressed_bytes": 7328
+      },
+      "metadata.npy": {
+        "crc32": 3687125229,
+        "uncompressed_bytes": 956
+      }
+    },
+    "features_sha256": "7f3fa7ce7286f77cfe785b340b737865d6e814ca1c2b7b438aff7ac49bc994d7",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "features": "data/processed/sd26006_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "EV2 sample minus one at 2000 Hz"
+  },
+  {
+    "session": "sd27005",
+    "short_id": "U8",
+    "probe": "UPROBE",
+    "contacts": 23,
+    "trials": 1112,
+    "source_archive": "sd27005_uprobe_processed_alignment_v1.npz",
+    "source_bytes": 91070577,
+    "features_sha256": "38e72a0f425ec2a55a644f8bc94ebfa14509f32e7b1178086f9745c1da2af9dc",
+    "sample_rate_hz": 2000,
+    "units": "stored acquisition counts",
+    "mean_estimator": "pooled trial/time absolute amplitudes then subtraction",
+    "response_window_ms_inclusive": [
+      0,
+      50
+    ],
+    "baseline_window_ms_inclusive": [
+      -50,
+      -10
+    ],
+    "source_sha256": "ce6105234a4206ce37fdebbf5733b89daf4d75bb2ae2767363e1df2e7c2b3de9",
+    "features": "data/processed/sd27005_features.npz",
+    "feature_schema_version": 1,
+    "analysis_onset_definition": "event-specific MUA TTL at 2000 Hz"
+  }
+]

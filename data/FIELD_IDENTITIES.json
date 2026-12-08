@@ -1,0 +1,1080 @@
+{
+  "cr19_251103_134626": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "8e54950758989a91c8890fc3ceafb7b9b377a0fa9a71c4d0c327dae9191bc37c"
+    },
+    "trial_energy": {
+      "shape": [
+        1909,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "e3bd47c4976dfe6fc76799a1bc08bffad1e7f22c1771e1279e5cf7621970d4b5"
+    },
+    "trial_baseline": {
+      "shape": [
+        1909,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "3ccf1e3bd8ae39604e9a800b599f518ee538332e195f8256a26e87cce5b0a926"
+    },
+    "trial_response": {
+      "shape": [
+        1909,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "b45f1f395805d5fb0999d0124a62649fff6bf81de7cd0ad3fb7d55685d8e14f2"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "d238e4fe1f768ff5b6acd0ef48d0a40e95b283c6a6968c5ac61735e49a8ec7a1"
+    },
+    "raw_events": {
+      "shape": [
+        1909
+      ],
+      "dtype": "int64",
+      "sha256": "e414f2e238662a24f8e7ec0e79aa41366819af87c420d21085eaf000194d157f"
+    },
+    "actual_events": {
+      "shape": [
+        1909
+      ],
+      "dtype": "int64",
+      "sha256": "e414f2e238662a24f8e7ec0e79aa41366819af87c420d21085eaf000194d157f"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1909
+      ],
+      "dtype": "float64",
+      "sha256": "8884bd9873c1516ed8825cd10b6974b7a69701b0a1833339a2b6f69a875bb26e"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "cr23_251112_122643": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "1cc23d7e73ac71be131de833a351b2fa0442e8ca743305a57869cdaa8f6fa433"
+    },
+    "trial_energy": {
+      "shape": [
+        1515,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "4c458dd49c933fad2cab7eeabd12a2feb6d109179ee930119c0db24b1868a224"
+    },
+    "trial_baseline": {
+      "shape": [
+        1515,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "4e655142842b4fcc22bfae79180f0543a29d84f0d9dc6a589bb706677dd707bb"
+    },
+    "trial_response": {
+      "shape": [
+        1515,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "65fbcaf60fb2d7267928a7be52c94fe5327c723b322d5979b2755b801cdb017b"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "d71619b65b8a608944f90f0b1d5e773059454571acdfd870c3f1842f552d529c"
+    },
+    "raw_events": {
+      "shape": [
+        1515
+      ],
+      "dtype": "int64",
+      "sha256": "5d48f819f0f7d5b69e3049f60306314c9a2a15274e6e87c71bc809d81691bb43"
+    },
+    "actual_events": {
+      "shape": [
+        1515
+      ],
+      "dtype": "int64",
+      "sha256": "5d48f819f0f7d5b69e3049f60306314c9a2a15274e6e87c71bc809d81691bb43"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1515
+      ],
+      "dtype": "float64",
+      "sha256": "c1bbf24e358c461bcf86cc327f686ce3808e833d7b5a89ba31e1ff851f3e376e"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "cr25_251117_114700": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "5476d6b3ce0f8524331cd60c8bce0536d9a67770cd67955d1fc9d152e5396a67"
+    },
+    "trial_energy": {
+      "shape": [
+        1470,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "8ea49a8fd1749dd03a70fafab359104cdc3c45b45f9e6b1060ed14f3a17a340a"
+    },
+    "trial_baseline": {
+      "shape": [
+        1470,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "5ac3fc75f866491099a2a3630f1c7b21b6b5439b119fb30d07565e4e18d0a7c5"
+    },
+    "trial_response": {
+      "shape": [
+        1470,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "d1c464123752a02d9ff5be69e4064c13f2ff459debe1d4529d02caaf39f8e4b3"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "9fa99124d6dabcbaa97d87ca95a8a9abdf13c53511e8df7e693d16588a8c0a83"
+    },
+    "raw_events": {
+      "shape": [
+        1470
+      ],
+      "dtype": "int64",
+      "sha256": "d9c910c1705e5f3688c3060a424d729248293c312cd7613eab389b023a7a8ffb"
+    },
+    "actual_events": {
+      "shape": [
+        1470
+      ],
+      "dtype": "int64",
+      "sha256": "d9c910c1705e5f3688c3060a424d729248293c312cd7613eab389b023a7a8ffb"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1470
+      ],
+      "dtype": "float64",
+      "sha256": "f08c3efa54b231bf7dc0d23c340389162e92cdaf4a5640b6347dae29d653aefc"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "cr34_251203_113736": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "142776c99c2927004d60ab85702ed5271be84b8c252cb3b1544cdc2fc1d5ea5a"
+    },
+    "trial_energy": {
+      "shape": [
+        1501,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "d72a042d92ff7b41a4f219295ab910eede34c6d6b8b1cb06ae5e341b1ff66ebb"
+    },
+    "trial_baseline": {
+      "shape": [
+        1501,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "116cad2a74633e0eebab2c723fe8b290959959ffd716a39c9d8fdbdd9407dbef"
+    },
+    "trial_response": {
+      "shape": [
+        1501,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "f31ad168a23eeae7972a20edfaecc78705537cbb102f93fa5ee4b89dfdc321f4"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "4c3766ea782a05cece608667b49ee9ee2c90c5ef418acf929ea652cc1acee3b7"
+    },
+    "raw_events": {
+      "shape": [
+        1501
+      ],
+      "dtype": "int64",
+      "sha256": "3c208420711cf50c01e3c0a61f07ca1da8999b46345605bab64cd5efa4cf4ddf"
+    },
+    "actual_events": {
+      "shape": [
+        1501
+      ],
+      "dtype": "int64",
+      "sha256": "3c208420711cf50c01e3c0a61f07ca1da8999b46345605bab64cd5efa4cf4ddf"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1501
+      ],
+      "dtype": "float64",
+      "sha256": "f4b653d2b2b8fbc5298e95da367f4c748450e5f498edc5a6b8dc2ab8e886e5e5"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "sd29_230921_145256": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "e7fe72471517060c91855ab68991c35fced4837bcec5b78b9de1d02547dbaa03"
+    },
+    "trial_energy": {
+      "shape": [
+        1516,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "57c434d4edc0b238d13d29505f351e2d88adf23632052a6c0175d3882e64718a"
+    },
+    "trial_baseline": {
+      "shape": [
+        1516,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "50eaf27ed57872e926cc7f752a5775873a904858c79d3d8708ec08bb1aa1f922"
+    },
+    "trial_response": {
+      "shape": [
+        1516,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "3fb505126eb883596b2e80407c9dfac6a5019422069946073e0c5d03a0a51b9e"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "6710ac3e227a8be1565c27482fdb500bfe47a743a238bb7d78da8c4719f595ab"
+    },
+    "raw_events": {
+      "shape": [
+        1516
+      ],
+      "dtype": "int64",
+      "sha256": "97f4e8cd5c95c9be3277ed3dfa5b2bf7a17dba279a27ce602155dae255587b6c"
+    },
+    "actual_events": {
+      "shape": [
+        1516
+      ],
+      "dtype": "int64",
+      "sha256": "97f4e8cd5c95c9be3277ed3dfa5b2bf7a17dba279a27ce602155dae255587b6c"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1516
+      ],
+      "dtype": "float64",
+      "sha256": "d05781b5e0cdf3c48d8fcfdf9004e1c6c63c92abe4c7450e34038c042079da12"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "sd33_240110_115023": {
+    "energy": {
+      "shape": [
+        15,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "64b28483100ac90bb258023074cd3ed40e1dac48b93ad4a6eb30c5972c255303"
+    },
+    "trial_energy": {
+      "shape": [
+        1201,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "35a6f344e56d339f2db2f07ddbc10e955e739c149f458167e4cddbc84778cfc8"
+    },
+    "trial_baseline": {
+      "shape": [
+        1201,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "56a238585e45047575e500f5a7364f1078ea722ea0d4d3177c93507c33b6ddc6"
+    },
+    "trial_response": {
+      "shape": [
+        1201,
+        64
+      ],
+      "dtype": "float64",
+      "sha256": "bfb6166dfa9a20094d3b50d71da772712ac5d17188ca1b2ec91cea0b4046fca1"
+    },
+    "time_ms": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "1390a69547ab7d66baf088a7cf74da1f2839ba2ee878aa6a1f44be69cbc50b83"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        600
+      ],
+      "dtype": "float64",
+      "sha256": "c7eed5b67e31907cd936ea54b047201a1a9b58bda045562748762b44ad6338bd"
+    },
+    "raw_events": {
+      "shape": [
+        1201
+      ],
+      "dtype": "int64",
+      "sha256": "fd726a0ba0f56296a9e969bd6a9e2cc1861edb853a19176cce61056a6f36fc11"
+    },
+    "actual_events": {
+      "shape": [
+        1201
+      ],
+      "dtype": "int64",
+      "sha256": "fd726a0ba0f56296a9e969bd6a9e2cc1861edb853a19176cce61056a6f36fc11"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1201
+      ],
+      "dtype": "float64",
+      "sha256": "b989af707cd8497a8d870d2c05c4f59e7cda9a3660dff664a267190851a30edb"
+    },
+    "contact_indices0": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64",
+      "sha256": "7a4644928f3a08db905254fd7e5e53ef19a46d932a2ecd372b45462413a82619"
+    }
+  },
+  "cr08008": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "e0c5655aa0ae0e25e0a2a00c5be1d95c01c530628fbdbbbbe35ed298c9179bb6"
+    },
+    "trial_energy": {
+      "shape": [
+        1050,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "732a11194eb18af13948952bfac7d10ccb610b80fd7826e60696835e5ba8f5aa"
+    },
+    "trial_baseline": {
+      "shape": [
+        1050,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "5927e204277ccd6a8d592d7ae08cf40ec79efef0c49b42ba7977b8c62d3d8a35"
+    },
+    "trial_response": {
+      "shape": [
+        1050,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "cdb9b6ead3632832dd612e625065621fcd9b90fbe8b229f1e5ccea715e3d68a8"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "f5d0f267b0af9515d097b117cbd60f23fd1c681571559c20b2dcfc47e07ccf3d"
+    },
+    "raw_events": {
+      "shape": [
+        1050
+      ],
+      "dtype": "int64",
+      "sha256": "ea66b82274f3cf353228b3a879eeb58c27a5ad7b9f7274a8a2d4d91536a57bb3"
+    },
+    "actual_events": {
+      "shape": [
+        1050
+      ],
+      "dtype": "int64",
+      "sha256": "97c03e31db7b2ae66aef9373be1d1388dcba83c9a523c182bf9bec8f95bf1c03"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1050
+      ],
+      "dtype": "float64",
+      "sha256": "9953937b765923cf4387592e8de6ce6273313e29c25e45873034ab8f59ce12c4"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "cr11005": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "928dc2fc2e8890ad7edd0d1a9b490fb3af656aa4bb6f591f920a99b0e49da863"
+    },
+    "trial_energy": {
+      "shape": [
+        1170,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "b746a463cb9fe109d9f85c6b5dfd4593680e06e2176a50903f9fd27fe2110372"
+    },
+    "trial_baseline": {
+      "shape": [
+        1170,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "158d9077421d0bfcf97da6369155834881be13112ed0933cd830bf94736d15a7"
+    },
+    "trial_response": {
+      "shape": [
+        1170,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "978fa27885f29d8bf185dba53d4fa46c135557591900ff5e7f3d33ddb6fae4cc"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "ad0276b7091458c6ce3d4cf8e49190c0a52e661c81a66d9f5701871febd596c4"
+    },
+    "raw_events": {
+      "shape": [
+        1170
+      ],
+      "dtype": "int64",
+      "sha256": "6d29d5d7099e7ef6039d948f9a52bb4e70a1e12888ebeebf49a46df645cdf518"
+    },
+    "actual_events": {
+      "shape": [
+        1170
+      ],
+      "dtype": "int64",
+      "sha256": "c0e86a8431241c64564b5db969b87f77b1d021fe9c89f8929da99c6a05f701a6"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1170
+      ],
+      "dtype": "float64",
+      "sha256": "40f5b9594e6d301e562a39b4af13f63a3439748d7259402cedb014fc9729ff6d"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "cr15008": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "1cfa40a726e27bdc4256ddbce25ba0505d379580212123d914e9bce4e31e898b"
+    },
+    "trial_energy": {
+      "shape": [
+        1080,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "8a4333044404cc947e246ffe97baa737799343e68d123840ece1f8dc6e65e060"
+    },
+    "trial_baseline": {
+      "shape": [
+        1080,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "bcb92c00223fd7718afde82a8e56f03342e8272809be816d9d537c50eb991c4d"
+    },
+    "trial_response": {
+      "shape": [
+        1080,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "ee4a19c6d3f988921cc2e23de5f862e122715fe4d54e8490a0885db9c2ce2cf2"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "8cf4c650f4d284e0435f2c2f83430dfaf1cf5d1d90580ccd5f130e9645ac36f8"
+    },
+    "raw_events": {
+      "shape": [
+        1080
+      ],
+      "dtype": "int64",
+      "sha256": "79939bd6b6205a61db5835981d195e8b017de7d21bc64db5081a1dc29382bf0e"
+    },
+    "actual_events": {
+      "shape": [
+        1080
+      ],
+      "dtype": "int64",
+      "sha256": "a0f624a71651a44ec45aec143bb61aa516612339caf901f4d6fd0fa300e7a424"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1080
+      ],
+      "dtype": "float64",
+      "sha256": "23d4ce96ef92e7b3969046160f09ad66b25d247d2c3f2a144e3d7883d4bb70a6"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "cr33010": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "1a76cba2e4b7e6735fa95db867e80f78941a559493b768177fe3e05026570e6c"
+    },
+    "trial_energy": {
+      "shape": [
+        1020,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "2372e8e7cfba83dc07c518cd7ed1eb709c34350b23f064ffd0557dd339233047"
+    },
+    "trial_baseline": {
+      "shape": [
+        1020,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "d4ffbeee60c51ad7d7d3bab5b956a01302d89d6208e81f262970c231fbd90136"
+    },
+    "trial_response": {
+      "shape": [
+        1020,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "f58aba2da9166f7900c94772c6c3bb28d0a3a016cc163b0014374b164cc49ac3"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "e532cd6218601e52ea2de8fc51dfc7bfb9466cea278e6ce7b78de12fcba461cf"
+    },
+    "raw_events": {
+      "shape": [
+        1020
+      ],
+      "dtype": "int64",
+      "sha256": "893c77d8ecb3dddb6d65bb9c42528b5fa1981dd97eb82bfd1390c912202dfe89"
+    },
+    "actual_events": {
+      "shape": [
+        1020
+      ],
+      "dtype": "int64",
+      "sha256": "b87dd81fe963019e0398a0b4a8fc67fbe73bff382dfc079cfda74f131390bb2d"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1020
+      ],
+      "dtype": "float64",
+      "sha256": "50a95566c3064ac0008c6d00d762fca52e3cf76001d5be6639a2034fefec3a78"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "sd21012": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "5b05098004ed05a2c29752bd159ee10c15e094c0be11801606cd7430780f2a2f"
+    },
+    "trial_energy": {
+      "shape": [
+        1051,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "b1337ec30ec6c32653c39d13f2bc68e6d6ce6cc9273a508eca78542519287147"
+    },
+    "trial_baseline": {
+      "shape": [
+        1051,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "57e0ff81ccdd38a961fe9904fe12a12bd3c3e9ce119cefd79c6adc659f46b779"
+    },
+    "trial_response": {
+      "shape": [
+        1051,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "fb633ed564988b3ee0d791f925427f99f57708d0012b0a520970d1020c23157e"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "f6d77a774330846da334be819262973154847c89ffbe2469820601cb118d57ba"
+    },
+    "raw_events": {
+      "shape": [
+        1051
+      ],
+      "dtype": "int64",
+      "sha256": "6461f391ff07c7fba91f6eb3ea220c8d57dda422cc91027ba825e07912ad19d1"
+    },
+    "actual_events": {
+      "shape": [
+        1051
+      ],
+      "dtype": "int64",
+      "sha256": "ce5176188256dbb87baa658b8af6cea7c291babb2f0dcda426b41cbb0d21f9aa"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1051
+      ],
+      "dtype": "float64",
+      "sha256": "886a9d0a2a977f5d275ab3218d396ac6b4a3ce0d4bf145732a9f56f8db60d551"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "sd24010": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "4c87f3c9275940b82975b245162830830c0a8f20e594182affc2300e8df94973"
+    },
+    "trial_energy": {
+      "shape": [
+        1158,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "df6a492457e12f555901ed403abcbbc31eaf4a4dcf4cdf6b65c6c48cafef1450"
+    },
+    "trial_baseline": {
+      "shape": [
+        1158,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "a04783c112e31aaa9ca46a093c67d58b64163ef05216c46f73690b5f8c03b28f"
+    },
+    "trial_response": {
+      "shape": [
+        1158,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "b9a462f6f87c02f4cbe0587aec709737ab98ef2a9fac2ddc31dd509d876312fb"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "87d1aea1a23046a3571d30626cfd98004e44cf2f567910cc46f57080d3a037e7"
+    },
+    "raw_events": {
+      "shape": [
+        1158
+      ],
+      "dtype": "int64",
+      "sha256": "15c13fc933c6ddd4a5e6429607dc8cec0d8c918730eac963f3cd531a6138f69e"
+    },
+    "actual_events": {
+      "shape": [
+        1158
+      ],
+      "dtype": "int64",
+      "sha256": "9308b083f4416537fd02573f77422213140ff46e55fa663e6c1bb2fa6886cc8b"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1158
+      ],
+      "dtype": "float64",
+      "sha256": "d0293c7f77cca3bffbcee2b3949df17a60e58f28e0083fbbbc559c0931be127a"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "sd26006": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "d9799f7c4053ddb7c110d0493a19387156f70122024eeae4a9db94554a0e8d63"
+    },
+    "trial_energy": {
+      "shape": [
+        901,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "80bbd2b53624344446e4d3c98fc9fcee9411b5793dceee9fc0bfaea6b4053dd8"
+    },
+    "trial_baseline": {
+      "shape": [
+        901,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "c66f587454b130e5baf715c23fce916a93346729603ab91ab18d177fd6a2f4fa"
+    },
+    "trial_response": {
+      "shape": [
+        901,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "2e3ce453c0943a5e036737d3dc87aa871be68ac6e1f9aba2848ac54cae5598ae"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "79da8c1c01652466491359d20e985aeb71703a6ed8567967daee48e9575b63f9"
+    },
+    "raw_events": {
+      "shape": [
+        901
+      ],
+      "dtype": "int64",
+      "sha256": "2da2894982c3b2b41ca9de6d7b6fefa7c193e0d595a5403ba94190683dacbac8"
+    },
+    "actual_events": {
+      "shape": [
+        901
+      ],
+      "dtype": "int64",
+      "sha256": "86df40221014fdcb61ac83278b0f2cf50baae6ab20ba0a2c067880e72baf35ac"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        901
+      ],
+      "dtype": "float64",
+      "sha256": "f5ac248ed3de5b7aa72bf8149430ed61fa01e46b1a2bc86bfc8bbae244c5d481"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  },
+  "sd27005": {
+    "energy": {
+      "shape": [
+        15,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "342113fb7b80371e88abc114e306bdd213b934c9c760c17733dee9e8911348f1"
+    },
+    "trial_energy": {
+      "shape": [
+        1112,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "835dad91cc278fadb80b759637afca604f0aa0ad3152b5c6abafce4981d1054d"
+    },
+    "trial_baseline": {
+      "shape": [
+        1112,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "16d512cb7ccd664462ee82373c96d0c7816b77318ba3e546c138078207be26d3"
+    },
+    "trial_response": {
+      "shape": [
+        1112,
+        23
+      ],
+      "dtype": "float64",
+      "sha256": "2f7611c0a0902bffbd8899e7782e4d5689f15ec8f6e70453ca9e76a9a5849fa9"
+    },
+    "time_ms": {
+      "shape": [
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "7dbcf7b1664e813d43254bad49f4c02e6814588234a2a01d06bfd5bed06a4d39"
+    },
+    "mean_contact_waveform": {
+      "shape": [
+        15,
+        900
+      ],
+      "dtype": "float64",
+      "sha256": "992670c45665a9c5bbefe8f37f47b66af887a135cb4d0bb115630f09ca2c21aa"
+    },
+    "raw_events": {
+      "shape": [
+        1112
+      ],
+      "dtype": "int64",
+      "sha256": "1e00f5f132c429a3e18a6bffb28b8321598cbf0d0f4f00c6ea0783da345ba41b"
+    },
+    "actual_events": {
+      "shape": [
+        1112
+      ],
+      "dtype": "int64",
+      "sha256": "0b7a61d30c7ef6fa416721ad754b7bf7a5916e45f520129839643e8622dd33e5"
+    },
+    "analysis_onset_seconds": {
+      "shape": [
+        1112
+      ],
+      "dtype": "float64",
+      "sha256": "e297b839d0de2f0fc0fb7acfa7515d47e8658c3ddcb912fa6af0a505782d026b"
+    },
+    "contact_indices0": {
+      "shape": [
+        23
+      ],
+      "dtype": "int64",
+      "sha256": "632d419b42ca8862d252d5d083a4e61b18906b9eef31d2098744b69fd8ca9726"
+    }
+  }
+}

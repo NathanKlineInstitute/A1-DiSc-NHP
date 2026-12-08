@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+outputs/
+.venv/
+
+# Local credentials, environments and raw recordings
+.env
+.env.*
+*.pem
+*.key
+/.ssh/
+/.aws/
+/data/raw/
+/raw/
+*.ns[1-6]
+*.nev
+*.edf
